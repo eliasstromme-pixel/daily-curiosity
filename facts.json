@@ -1,0 +1,215 @@
+{
+  "version": 2,
+  "facts": [
+    {
+      "category": "Verdensrommet",
+      "text": "Månen fjerner seg fra jorda omtrent like raskt som fingerneglene dine vokser.",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/solar-system/moon/10-things-what-we-learn-about-earth-by-studying-the-moon/"
+    },
+    {
+      "category": "Dyreliv",
+      "text": "En glassvaseformet dyphavssvamp kan huse et rekepar som blir værende inni svampen hele livet.",
+      "source": "NOAA",
+      "url": "https://oceanservice.noaa.gov/facts/glass-sponge.html"
+    },
+    {
+      "category": "Dyreliv",
+      "text": "Noen svamper på havbunnen fanger og spiser små dyr i stedet for å filtrere vann.",
+      "source": "NOAA",
+      "url": "https://oceanexplorer.noaa.gov/ocean-fact/what-is-a-carnivorous-sponge/"
+    },
+    {
+      "category": "Astrofysikk",
+      "text": "En sukkerbitstor mengde materiale med tettheten til en nøytronstjerne kan ha en masse på rundt en milliard tonn.",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/universe/stories/quick-reads/neutron-stars-are-weird/"
+    },
+    {
+      "category": "Astrofysikk",
+      "text": "Noen pulsarer er så regelmessige at radiopulsene over tid kan måle seg med atomklokker.",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/universe/stories/quick-reads/neutron-stars-are-weird/"
+    },
+    {
+      "category": "Astrofysikk",
+      "text": "En nøytronstjerne kan romme opptil to solmasser i et volum på størrelse med en by.",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/universe/stories/quick-reads/neutron-stars-are-weird/"
+    },
+    {
+      "category": "Dyreliv",
+      "text": "En liten manet, Turritopsis dohrnii, kan gå tilbake til et tidligere stadium i sin egen livssyklus.",
+      "source": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html"
+    },
+    {
+      "category": "Dyreliv",
+      "text": "Paradis-treslangen kan flate ut kroppen og gli gjennom lufta mellom trær.",
+      "source": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/fantastic-flyers-animals-that-fly-in-surprising-ways.html"
+    },
+    {
+      "category": "Dyreliv",
+      "text": "Kaguaner (flygelemurer) kan gli over 100 meter mellom trær uten å slå med vinger.",
+      "source": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/fantastic-flyers-animals-that-fly-in-surprising-ways.html"
+    },
+    {
+      "category": "Naturhistorie",
+      "text": "Et levende furutre i California var beregnet til å være over 5000 år gammelt i 2024.",
+      "source": "Guinness World Records",
+      "url": "https://www.guinnessworldrecords.com/world-records/oldest-living-individual-tree"
+    },
+    {
+      "category": "Dyreliv",
+      "text": "Maneter har eksistert i over 500 millioner år, lenge før dinosaurene.",
+      "source": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/what-is-a-jellyfish.html"
+    },
+    {
+      "category": "Verdensrommet",
+      "text": "Solsystemet beveger seg rundt Melkeveien med en gjennomsnittsfart på omtrent 720 000 km/t.",
+      "source": "NASA",
+      "url": "https://science.nasa.gov/sun/facts/"
+    },
+    {
+      "category": "Havet",
+      "text": "Et lag med så mange små havdyr at det reflekterer sonar, ble en gang forvekslet med havbunnen.",
+      "source": "NOAA",
+      "url": "https://oceanexplorer.noaa.gov/ocean-fact/dsl/"
+    },
+    {
+      "category": "Verdensrommet",
+      "text": "Venus bruker 243 jorddøgn på én rotasjon rundt sin egen akse, men bare 225 på én runde rundt sola.",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/venus/venus-facts/"
+    },
+    {
+      "category": "Dyreliv",
+      "text": "Vombater lager terningformet avføring. Formen oppstår inne i tarmen.",
+      "source": "University of Tasmania",
+      "url": "https://www.utas.edu.au/about/news-and-stories/articles/2021/1109-scientists-get-to-the-bottom-of-wombat-cubed-poo-mystery"
+    },
+    {
+      "category": "Verdensrommet",
+      "text": "En solnedgang på Mars kan være blå rundt sola.",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/solar-system/planets/mars/what-does-a-sunrise-sunset-look-like-on-mars/"
+    },
+    {
+      "category": "Havet",
+      "text": "Noen dyphavskoraller kan bli opptil 5000 år gamle.",
+      "source": "NOAA",
+      "url": "https://oceanservice.noaa.gov/facts/oldest-living-animal.html"
+    },
+    {
+      "category": "Verdensrommet",
+      "text": "På Merkur varer en full syklus med dag og natt omtrent 176 jorddøgn.",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/mercury/facts/"
+    },
+    {
+      "category": "Verdensrommet",
+      "text": "Sola roterer raskere ved ekvator enn ved polene.",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/sun/facts/"
+    },
+    {
+      "category": "Verdensrommet",
+      "text": "Mars har nesten like stort overflateareal som alt tørt land på jorda til sammen.",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/mars/facts/"
+    },
+    {
+      "category": "Dyreliv",
+      "text": "Noen svamper i havet omdanner næring til partikler som andre dyr kan spise.",
+      "source": "NOAA",
+      "url": "https://oceanservice.noaa.gov/facts/sponge.html"
+    },
+    {
+      "category": "Verdensrommet",
+      "text": "Neptuns store måne Triton går i bane motsatt vei av planetens rotasjon.",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/neptune/neptune-facts/"
+    },
+    {
+      "category": "Havet",
+      "text": "Noen koraller slipper ut kjønnsceller synkront, slik at store deler av et rev formerer seg samtidig.",
+      "source": "NOAA",
+      "url": "https://oceanservice.noaa.gov/facts/coral-spawning.html"
+    },
+    {
+      "category": "Verdensrommet",
+      "text": "På Saturns måne Titan regner det flytende metan, som fyller elver og innsjøer.",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/saturn/moons/titan/facts/"
+    },
+    {
+      "category": "Verdensrommet",
+      "text": "Romteleskopet James Webb har observert en vannsky fra månen Enceladus som strekker seg mer enn 20 ganger månens diameter.",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/svs/enceladus/"
+    },
+    {
+      "category": "Verdensrommet",
+      "text": "Jupiters måne Io har hundrevis av vulkaner. Noen av dem sender lavafontener titalls kilometer opp.",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/jupiter/jupiter-moons/io/"
+    },
+    {
+      "category": "Verdensrommet",
+      "text": "Fra noen steder på Merkur kan sola stå opp, gå ned igjen og deretter stå opp på nytt samme morgen.",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/mercury/facts/"
+    },
+    {
+      "category": "Verdensrommet",
+      "text": "Saturns måne Titan er større enn planeten Merkur.",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/saturn/moons/titan/facts/"
+    },
+    {
+      "category": "Dyreliv",
+      "text": "Nordamerikansk skogfrosk kan overleve at deler av kroppen fryser om vinteren, og tine igjen om våren.",
+      "source": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/ways-animals-survive-cold.html"
+    },
+    {
+      "category": "Naturhistorie",
+      "text": "Haienes evolusjonshistorie begynte før de første trærne fantes på jorda.",
+      "source": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/shark-evolution-a-450-million-year-timeline.html"
+    },
+    {
+      "category": "Dyreliv",
+      "text": "Grønlandshaien kan trolig bli rundt 400 år gammel, og er blant de lengstlevende virveldyrene.",
+      "source": "Natural History Museum",
+      "url": "https://www.nhm.ac.uk/discover/nine-types-of-sharks-in-the-ocean.html"
+    },
+    {
+      "category": "Teknologihistorie",
+      "text": "I 1947 ble en møll funnet i et relé i datamaskinen Harvard Mark II. Den ble teipet inn i maskinens loggbok som en ekte computer bug.",
+      "source": "Computer History Museum",
+      "url": "https://www.computerhistory.org/tdih/September/09/"
+    },
+    {
+      "category": "Geologi",
+      "text": "Challengerdypet i Marianergropa ligger nesten 11 km under havoverflaten. Det er dypere enn Mount Everest er høyt.",
+      "source": "USGS",
+      "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+    },
+    {
+      "category": "Verdensrommet",
+      "text": "Uranus roterer nesten liggende på siden, sammenlignet med de fleste andre planetene.",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/uranus/facts/"
+    },
+    {
+      "category": "Teknologihistorie",
+      "text": "I 1947 ble en elektronisk datamaskinminnetype testet som lagret informasjon som elektriske ladninger på en bilderørskjerm.",
+      "source": "Computer History Museum",
+      "url": "https://www.computerhistory.org/timeline/1947/"
+    }
+  ]
+}
