@@ -1,0 +1,36 @@
+name: Oppdater Daily Curiosity
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 7 * * 1'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-curiosity-bank
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Hent repository
+        uses: actions/checkout@v6
+      - name: Test og oppdater faktabank
+        run: |
+          python3 update_facts.py --self-test
+          python3 update_facts.py
+      - name: Lagre endringer hvis banken er utvidet
+        run: |
+          git add -- facts.json
+          if git diff --cached --quiet; then
+            echo 'Ingen nye fakta denne gangen.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Legg til nye vitenskapsfakta'
+          git push
