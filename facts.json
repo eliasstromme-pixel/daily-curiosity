@@ -2190,20 +2190,6 @@
       "text": "Det vi kaller en sopp i skogen, er ofte bare fruktlegemet til et langt større nettverk av tråder i bakken.",
       "source": "Store norske leksikon",
       "url": "https://snl.no/sopp"
-    },
-    {
-      "category": "Geologi – ny observasjon",
-      "text": "Den 23.12.2026 registrerte USGS et jordskjelv omtrent 650 km under jordoverflaten, dypt nede i mantelen.",
-      "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u82x/executive",
-      "auto_id": "usgs:us7000u82x"
-    },
-    {
-      "category": "Geologi – ny observasjon",
-      "text": "Den 11.12.2026 registrerte USGS et jordskjelv omtrent 602 km under jordoverflaten, dypt nede i mantelen.",
-      "source": "USGS",
-      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5im/executive",
-      "auto_id": "usgs:us7000u5im"
     }
   ]
 }
